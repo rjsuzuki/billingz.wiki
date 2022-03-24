@@ -1,4 +1,4 @@
-# Terminologies Comparison ### 
+# Table of Library Terminologies ### 
 |  Term         | Billingz      | Google        | Amazon        |
 | ------------- | ------------- | ------------- | ------------- |
 | Product	| Product	| Product	| Product       |
