@@ -4,6 +4,6 @@
 
 [Release History and Notes](https://github.com/rjsuzuki/billingz/releases)
 
-## Documentation
+## Code Documentation
 
 [Click here to view full documentation](https://rjsuzuki.github.io/billingz/)
