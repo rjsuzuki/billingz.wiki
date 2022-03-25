@@ -1,4 +1,4 @@
-# Overview
+# The Order object
 
 ## State of an Order
 * `UNKNOWN` = Initial state
