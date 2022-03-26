@@ -1,4 +1,4 @@
-# API Methods Table
+## API Methods Table
 The table below shows the equivalent method for each library.
 
 |  Description of action         | Billingz      | Google        | Amazon        |
@@ -10,7 +10,7 @@ The table below shows the equivalent method for each library.
 | "Consume a product" | calling validated() from the ValidatorCallback will automatically handle the consumption process for each library	| consume()	| notifyFulfillment() |
 
 
-# Google 
+## Google 
 
 ### Purchase tokens and Order IDs
 * Google Play tracks products and transactions using purchase tokens and Order IDs.
@@ -22,7 +22,7 @@ Order IDs are created every time a financial transaction occurs. Purchase tokens
 
 * For one-time products, every purchase creates a new purchase token. Most purchases also generate a new Order ID. The exception to this is when the user is not charged any money, as described in Promo codes.
 
-# Amazon
+## Amazon
 
 * `Subscriptions and entitlements`: You will always receive a receipt for subscription and entitlement purchases.
 * `Consumables`: If a consumable transaction is successful, and you record fulfillment information in Amazon’s systems (e.g. you call notifyFullfilment), you will not receive a receipt. In all other cases, you will receive a receipt for consumables. The method only returns fulfilled consumable purchases in rare cases, such as if an app crashes after fulfillment but before Amazon is notified, or if an issue occurs on Amazon's end after fulfillment. In these cases, you would need to remove the duplicate receipts so as not to over fulfill the item. When you deliver an item, record somewhere that you have done so, and do not deliver again even if you receive a second receipt.
