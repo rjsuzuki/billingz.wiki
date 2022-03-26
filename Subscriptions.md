@@ -1,4 +1,4 @@
-# Subscription Billing Period Differences
+## Subscription Billing Period Differences
 
 | Marketplace       | Weekly     | Bi-weekly  | Monthly    | Bi-monthly | Quarterly  | Semi-annually | Annually   |  Custom  |
 | ----------        | ---------- | ---------- | ---------- | ---------- | ---------- | ----------    | ---------- | -------- |
@@ -6,7 +6,7 @@
 | Amazon Appstore   |    X       |     X      |     X      |    X       |     X      |       X       |     X      |          |
 
  
-# Google
+## Google
 
 * For subscriptions, an initial purchase creates a purchase token and an Order ID. For each continuous billing period, the purchase token stays the same, and a new Order ID is issued. Upgrades, downgrades, replacements, and re-sign-ups all create new purchase tokens and Order IDs.
 
@@ -20,7 +20,7 @@ Subscriptions automatically renew until they are canceled. A subscription can go
 * `Expired`: User has cancelled and lost access to the subscription. The user is considered churned at expiration.
 
 
-# Amazon 
+## Amazon 
 
 
 ***
