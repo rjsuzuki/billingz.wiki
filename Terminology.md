@@ -1,4 +1,4 @@
-# Billing API Terminologies ### 
+## Billing API Terminologies ### 
 |  Term         | Billingz      | Google        | Amazon        |
 | ------------- | ------------- | ------------- | ------------- |  
 | Product	|Product	| Product	| Product       |
@@ -11,7 +11,7 @@
 | Proof of Purchase | Receipt | Purchase | Receipt |
 | Identifier of a Proof of Purchase | Entitlement | Purchase Token | Receipt ID |
 
-# Products / SKUs
+## Products / SKUs
 
 |  Type         | Definition      | Example |
 | ------------- | ------------- | ------------- |
