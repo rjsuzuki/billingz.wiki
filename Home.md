@@ -1,10 +1,10 @@
-# Welcome to the billingz wiki!
+## Welcome to the billingz wiki!
 
-# Version History
+## Version History
 
 [Release History and Notes](https://github.com/rjsuzuki/billingz/releases)
 
-# Code Documentation
+## Code Documentation
 
 [Click here to view full documentation](https://rjsuzuki.github.io/billingz/)
 
