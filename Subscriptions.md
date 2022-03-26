@@ -8,6 +8,8 @@
  
 # Google
 
+* For subscriptions, an initial purchase creates a purchase token and an Order ID. For each continuous billing period, the purchase token stays the same, and a new Order ID is issued. Upgrades, downgrades, replacements, and re-sign-ups all create new purchase tokens and Order IDs.
+
 Subscriptions automatically renew until they are canceled. A subscription can go through the following states:
 
 * `Active`: User is in good standing and has access to the subscription.
