@@ -125,7 +125,7 @@ repositories {
 
 ```
  
-### Important Note
+### Best Practices
 When integrating support for both `Google` and `Amazon` packages, always use the base classes (interface) provided by the `Core` package so that your project can seamlessly transition to either marketplaces with little to no extra code. The base classes can be easily identified by this library's naming convention of ending the class in the character 'z'. 
 
 For example:
